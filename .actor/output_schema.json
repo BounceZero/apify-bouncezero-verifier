@@ -1,0 +1,19 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "BounceZero Email Verification Output",
+  "description": "Per email verification verdicts in the default dataset and aggregate run summary in the default key value store.",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Verification Verdicts",
+      "description": "Verified email records stored in the default dataset.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Run Summary",
+      "description": "Aggregate counts of verified, invalid, catch all, disposable, and zero cost unknown emails.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/SUMMARY"
+    }
+  }
+}
