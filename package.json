@@ -1,0 +1,35 @@
+{
+  "name": "apify-bouncezero-email-verifier",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Official BounceZero Email Verification Actor for Apify Store: Dual Stack SMTP, Catch All & Protected ISP verification with $0 charged on Unknowns.",
+  "main": "src/main.js",
+  "keywords": [
+    "apify",
+    "actor",
+    "email-verification",
+    "email-validation",
+    "deliverability",
+    "smtp",
+    "catch-all",
+    "lead-enrichment",
+    "bouncezero"
+  ],
+  "license": "MIT",
+  "homepage": "https://bouncezero.io",
+  "author": {
+    "name": "BOUNCEZERO LTD",
+    "email": "support@bouncezero.io",
+    "url": "https://bouncezero.io"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "check": "node --check src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

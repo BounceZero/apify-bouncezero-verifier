@@ -1,0 +1,44 @@
+{
+  "title": "BounceZero Email Verifier Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "apiKey": {
+      "title": "BounceZero API Key",
+      "type": "string",
+      "description": "Your BounceZero API key (starts with bz_live_ or bz_test_). Get 100 free verification credits at https://app.bouncezero.io/auth?view=register",
+      "editor": "textfield",
+      "isSecret": true
+    },
+    "emails": {
+      "title": "Email Addresses",
+      "type": "array",
+      "description": "List of email addresses to verify. Duplicates and blank entries are automatically normalized.",
+      "editor": "stringList",
+      "prefill": [
+        "support@bouncezero.io"
+      ]
+    },
+    "emailsText": {
+      "title": "Paste Emails (Optional Newline or Comma Separated)",
+      "type": "string",
+      "description": "Optional raw newline, comma, or semicolon separated list of email addresses (merged with the Email Addresses list).",
+      "editor": "textarea"
+    },
+    "concurrency": {
+      "title": "Parallel Concurrency",
+      "type": "integer",
+      "description": "Number of simultaneous verification requests (1 to 25).",
+      "default": 8,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "onlySafeToSend": {
+      "title": "Output Only Verified Safe to Send Emails",
+      "type": "boolean",
+      "description": "When enabled, only rows classified as verified (100% deliverable) are written to the output dataset.",
+      "default": false
+    }
+  },
+  "required": ["apiKey"]
+}

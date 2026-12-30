@@ -1,0 +1,47 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "email": { "type": "string", "title": "Email" },
+      "classification": { "type": "string", "title": "Verdict" },
+      "is_deliverable": { "type": ["boolean", "null"], "title": "Deliverable" },
+      "score": { "type": ["number", "null"], "title": "Score" },
+      "provider": { "type": ["string", "null"], "title": "Mail Provider" },
+      "is_catch_all": { "type": "boolean", "title": "Catch All" },
+      "is_disposable": { "type": "boolean", "title": "Disposable" },
+      "is_role_account": { "type": "boolean", "title": "Role Account" },
+      "credit_charged": { "type": "integer", "title": "Credit Charged" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Verification Verdicts",
+      "transformation": {
+        "fields": [
+          "email",
+          "classification",
+          "is_deliverable",
+          "score",
+          "provider",
+          "is_catch_all",
+          "is_disposable",
+          "credit_charged"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "email": { "label": "Email", "format": "text" },
+          "classification": { "label": "Verdict", "format": "text" },
+          "is_deliverable": { "label": "Deliverable", "format": "boolean" },
+          "score": { "label": "Score", "format": "number" },
+          "provider": { "label": "Provider", "format": "text" },
+          "is_catch_all": { "label": "Catch All", "format": "boolean" },
+          "is_disposable": { "label": "Disposable", "format": "boolean" },
+          "credit_charged": { "label": "Credits Used", "format": "number" }
+        }
+      }
+    }
+  }
+}

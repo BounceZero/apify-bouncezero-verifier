@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "bouncezero-email-verifier",
+  "title": "BounceZero Email Verifier ($0 on Unknowns)",
+  "description": "Verify B2B corporate, Google Workspace, Microsoft 365, catch all, and consumer ISP emails via real time SMTP and provider verification. Inconclusive Unknown results cost $0.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}
